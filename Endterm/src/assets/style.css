@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  color: #263244;
+  background: #f5f7fa;
+  font-family: Arial, sans-serif;
+}
+
+.shell {
+  width: min(900px, calc(100% - 36px));
+  margin: 0 auto;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e9edf2;
+}
+
+.header-inner, nav, .book-actions, .book-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header-inner {
+  min-height: 64px;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding-block: 12px;
+}
+
+nav {
+  gap: 12px 18px;
+}
+
+.brand {
+  font-weight: bold;
+}
+
+nav .router-link-exact-active {
+  text-decoration: underline;
+}
+
+.content {
+  padding: 36px 0 60px;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.filters .ant-input-affix-wrapper {
+  max-width: 360px;
+}
+
+.filters .ant-select {
+  min-width: 160px;
+}
+
+.book-list {
+  display: grid;
+  gap: 12px;
+}
+
+.book-card h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.book-card p {
+  margin: 6px 0;
+}
+
+.book-card p, .byline, .empty-state {
+  color: #728095;
+}
+
+.book-meta {
+  gap: 6px;
+}
+
+.book-meta .ant-tag {
+  margin: 0;
+}
+
+.empty-state {
+  margin: 16px 0;
+}
+
+.detail, .form-panel {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e9edf2;
+  border-radius: 8px;
+}
+
+.detail {
+  max-width: 650px;
+}
+
+.detail h1 {
+  margin: 10px 0 8px;
+}
+
+.form-panel {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.back, .form-link {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.form-link {
+  margin: 16px 0 0;
+}
+
+.book-actions {
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.book-actions .ant-select {
+  min-width: 160px;
+}
+
+.notice, .request-state {
+  margin: 12px 0;
+}
+
+.request-state {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 520px) {
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters .ant-input-affix-wrapper {
+    max-width: none;
+  }
+}
