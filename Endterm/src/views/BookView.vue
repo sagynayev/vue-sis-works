@@ -37,6 +37,9 @@ watch(() => route.params.id, (id) => { if (id) load() }, { immediate: true })
       <h1>{{ book.title }}</h1>
       <p class="byline">{{ book.author }} · {{ book.year }}</p>
       <p>{{ book.description }}</p>
+      <p v-if="book.readingUrl">
+        <a :href="book.readingUrl" target="_blank" rel="noopener noreferrer">Read on Project Gutenberg</a>
+      </p>
       <template v-if="auth.user">
         <div class="book-actions">
           <a-button :type="entry.favorite ? 'default' : 'primary'" :disabled="saving" @click="update({ favorite: !entry.favorite })">

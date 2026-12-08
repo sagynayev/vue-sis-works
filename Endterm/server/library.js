@@ -13,7 +13,12 @@ function makeUser(email, password, role = 'reader') {
 
 function loadData() {
   try {
-    return JSON.parse(readFileSync(dataFile, 'utf8'))
+    const data = JSON.parse(readFileSync(dataFile, 'utf8'))
+    for (const book of data.books) {
+      const original = books.find(({ id }) => id === book.id)
+      if (original && !book.readingUrl) book.readingUrl = original.readingUrl
+    }
+    return data
   } catch (error) {
     if (error.code !== 'ENOENT') throw error
     return {
